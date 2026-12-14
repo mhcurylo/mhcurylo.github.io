@@ -5,14 +5,14 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta http-equiv="content-type" content="text/html; charset=utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, viewport-fit=cover">
-  <link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://lunch.support/images/apple-touch-icon-144x144.png" />
-  <link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://lunch.support/images/apple-touch-icon-120x120.png" />
-  <link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://lunch.support/images/apple-touch-icon-72x72.png" />
-  <link rel="apple-touch-icon-precomposed" sizes="57x57" href="https://lunch.support/images/apple-touch-icon-57x57.png" />
-  <link href="https://lunch.support/images/favicon.gif"  rel="icon" href="favicon.gif" type="image/gif" />
-  <link rel="stylesheet" href="https://lunch.support/style.css">
+  <link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://mhcurylo.github.io/images/apple-touch-icon-144x144.png" />
+  <link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://mhcurylo.github.io/images/apple-touch-icon-120x120.png" />
+  <link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://mhcurylo.github.io/images/apple-touch-icon-72x72.png" />
+  <link rel="apple-touch-icon-precomposed" sizes="57x57" href="https://mhcurylo.github.io/images/apple-touch-icon-57x57.png" />
+  <link href="https://mhcurylo.github.io/images/favicon.gif"  rel="icon" href="favicon.gif" type="image/gif" />
+  <link rel="stylesheet" href="https://mhcurylo.github.io/style.css">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" rel="stylesheet">
-  <title>lunch.support • a smoll c notation</title>
+  <title>lunch|support • a smoll c notation</title>
   
   
   
@@ -22,8 +22,8 @@
   <div id="sidebar" >
     <div class="logo-title">
       <div class="title">
-        <img src=https://lunch.support/images/gencraft.png style="width:200px;height:200px;" alt="logo" />
-        <h3><a href="https://lunch.support/">lunch.support</a></h3>
+        <img src=https://mhcurylo.github.io/images/gencraft.png style="width:200px;height:200px;" alt="logo" />
+        <h3><a href="https://mhcurylo.github.io/">lunch|support</a></h3>
         <div class="description">
           <p>Philosophy as self help for software peoples.</p>
         </div>
@@ -47,9 +47,9 @@
         
         
         
-        <li><a  href="https://lunch.support/">Blog</a></li>
-        <li><a  href="https://lunch.support/about/">About</a></li><li><a  href="https://lunch.support/tags">Tags</a></li><li><a 
-            href="https://lunch.support/archive/">Archive</a></li></div>
+        <li><a  href="https://mhcurylo.github.io/">Blog</a></li>
+        <li><a  href="https://mhcurylo.github.io/about/">About</a></li><li><a  href="https://mhcurylo.github.io/tags">Tags</a></li><li><a 
+            href="https://mhcurylo.github.io/archive/">Archive</a></li></div>
       <div class="information">
         <div class="back_btn">
           <a onclick="window.history.go(-1)" ><i
@@ -58,14 +58,14 @@
         
         
         
-        <div class="avatar"><img src="https://lunch.support/images/favicon.gif"></div>
+        <div class="avatar"><img src="https://mhcurylo.github.io/images/favicon.gif"></div>
       </div>
     </div>
     <div class="autopagerize_page_element">
       <div class="content">
         
 <article class="post animated fadeInDown">
-  <h1><a href="https:&#x2F;&#x2F;lunch.support&#x2F;post-4&#x2F;">a smoll c notation</a></h1>
+  <h1><a href="https:&#x2F;&#x2F;mhcurylo.github.io&#x2F;post-4&#x2F;">a smoll c notation</a></h1>
   
   <div class="post-content"><h2 id="a-big-o-notation">A Big O notation</h2>
 <p>Every software witch keeps a pouch of Big O notation in the pocket of her skirt, just in case their microprocessor overheats or a db stalls.</p>
@@ -88,35 +88,30 @@ All <code>numbers</code> and <code>strings</code> have a cardinality of one to h
 <h2 id="some-types">some types</h2>
 <p>To assign smoll c to a basic type write the number of its instances or one if it is larger than sensible.
 Thus a smoll c cardinality is one for basic lanugage types except a boolean and a never. Never is never, zero not null. A boolean gets a cute little two.</p>
-<pre style="background-color:#2b303b;color:#c0c5ce;"><code><span>// the types
-</span><span>never // c of zero
-</span><span>null // c of one
-</span><span>undefined // c of one
-</span><span>number // c of one
-</span><span>string // c of one
-</span><span>boolean // c of two
-</span></code></pre>
-<h2 id="the-enums">the enums</h2>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="plain"><span class="giallo-l"><span>// the types</span></span>
+<span class="giallo-l"><span>never // c of zero</span></span>
+<span class="giallo-l"><span>null // c of one</span></span>
+<span class="giallo-l"><span>undefined // c of one</span></span>
+<span class="giallo-l"><span>number // c of one</span></span>
+<span class="giallo-l"><span>string // c of one</span></span>
+<span class="giallo-l"><span>boolean // c of two</span></span></code></pre><h2 id="the-enums">the enums</h2>
 <p>A smoll c of an enum is the number of instances of an enum.
 Why? Because it is a sum type of unit types! So we treat it as a sum of some ones.</p>
-<pre style="background-color:#2b303b;color:#c0c5ce;"><code><span>// the enums
-</span><span>type Zero = never; // no instance, c of zero
-</span><span>type One = &#39;OneOfOne&#39;; // one instance, c of one
-</span><span>type Two = &#39;OneOfTwo&#39; | &#39;TwoOfTwo&#39;; // two instances, co of two
-</span><span>type Three = &#39;OneOfThree&#39; | &#39;TwoOfThree&#39; | &#39;ThreeOfThree&#39;; // three instances, c of three
-</span><span>type Four = &#39;OneOfFour&#39; | &#39;TwoOfFour&#39; | &#39;ThreeOfFour&#39; | &#39;FourOfFour&#39;; // four instances, c of four
-</span></code></pre>
-<h2 id="the-algebra">the algebra</h2>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="plain"><span class="giallo-l"><span>// the enums</span></span>
+<span class="giallo-l"><span>type Zero = never; // no instance, c of zero</span></span>
+<span class="giallo-l"><span>type One = &#39;OneOfOne&#39;; // one instance, c of one</span></span>
+<span class="giallo-l"><span>type Two = &#39;OneOfTwo&#39; | &#39;TwoOfTwo&#39;; // two instances, co of two</span></span>
+<span class="giallo-l"><span>type Three = &#39;OneOfThree&#39; | &#39;TwoOfThree&#39; | &#39;ThreeOfThree&#39;; // three instances, c of three</span></span>
+<span class="giallo-l"><span>type Four = &#39;OneOfFour&#39; | &#39;TwoOfFour&#39; | &#39;ThreeOfFour&#39; | &#39;FourOfFour&#39;; // four instances, c of four</span></span></code></pre><h2 id="the-algebra">the algebra</h2>
 <p>The algebra of data types consists of addition and multiplication, a sum and a product, as all nice algebras do.</p>
 <p>It also has a cherry on the top of the algebra - the power of our domain functions.</p>
 <h2 id="the-sum">the sum</h2>
 <p>To count the smoll c cardinality of a union we add up the smoll c of its constituents.</p>
 <p>Let us look at a few types.</p>
-<pre style="background-color:#2b303b;color:#c0c5ce;"><code><span>// the sums
-</span><span>type SumWithOne = One | Two // c of three
-</span><span>type SumWithZero = Three | Zero // c of three
-</span><span>type SumOfThreeAndFourAndOne = Three | Four | One // c of eight
-</span></code></pre>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="plain"><span class="giallo-l"><span>// the sums</span></span>
+<span class="giallo-l"><span>type SumWithOne = One | Two // c of three</span></span>
+<span class="giallo-l"><span>type SumWithZero = Three | Zero // c of three</span></span>
+<span class="giallo-l"><span>type SumOfThreeAndFourAndOne = Three | Four | One // c of eight</span></span></code></pre>
 <p>The union type written using <code>|</code> constitutes a sum in our algebra.
 The first thing to notice is that the number of instances for each of the types is the number of singleton types constituting the union.
 The second thing is that adding a <code>Zero</code> does not change the number of instances - we never a never.
@@ -124,15 +119,14 @@ The third thing is that if <code>number</code> is a One and <code>null</code> is
 <h2 id="the-product">the product</h2>
 <p>To count the smoll c cardinality of a product we multiply the smoll c of the fields of the record.</p>
 <p>Let us look at a few types.</p>
-<pre style="background-color:#2b303b;color:#c0c5ce;"><code><span>// The products
-</span><span>
-</span><span>type ProductWithOne = { two: Two, one: One }// c of two
-</span><span>type ProductWithZero = { two: Two, zero: Zero }// no instances, c of zer!
-</span><span>type ProductOfThreeAndTwo = { three: Three, two: Two }  // c of six 
-</span><span>type ProductOfFourAndThreeAndTwo= { four: Four, three: Three, two: Two }  // c of twenty-four
-</span><span>type ProductOfFourAndThreeAndnumber= { four: Four, three: Three, number: number }  // c of twelve 
-</span><span>type ProductOfFourAndThreeAndnumberornull= { four: Four, three: Three, number: number | null }  // c of twenty-four
-</span></code></pre>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="plain"><span class="giallo-l"><span>// The products</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>type ProductWithOne = { two: Two, one: One }// c of two</span></span>
+<span class="giallo-l"><span>type ProductWithZero = { two: Two, zero: Zero }// no instances, c of zer!</span></span>
+<span class="giallo-l"><span>type ProductOfThreeAndTwo = { three: Three, two: Two }  // c of six </span></span>
+<span class="giallo-l"><span>type ProductOfFourAndThreeAndTwo= { four: Four, three: Three, two: Two }  // c of twenty-four</span></span>
+<span class="giallo-l"><span>type ProductOfFourAndThreeAndnumber= { four: Four, three: Three, number: number }  // c of twelve </span></span>
+<span class="giallo-l"><span>type ProductOfFourAndThreeAndnumberornull= { four: Four, three: Three, number: number | null }  // c of twenty-four</span></span></code></pre>
 <p>The record type written in typescript using <code>{}</code> constitutes a product in our algebra.
 The first thing to notice is that if we add an element with one instance to a record it does not change the number of instances - we multiply by one.
 The second thing is that multiplying by a zero gives zero - we can never a record with never.
@@ -140,37 +134,34 @@ The third thing is that changing a number field to nullable doubles the c cardin
 Check this out - an array of sixty-four <code>boolean</code>s has two to the power of sixty-four instances and you can store it in a sixty-four bit non-signed integer.</p>
 <h2 id="a-trick">a trick</h2>
 <p>Knowing the tricks of the trade, let's count the smoll c cardinality of a bunch of types to explain to ourselves why we enjoy parsing:</p>
-<pre style="background-color:#2b303b;color:#c0c5ce;"><code><span>// Example
-</span><span>type NullableUndefinedPerson = { age?: number | null, name?: string | null, surname?: string | null, gender?: &#39;M&#39; | &#39;F&#39; | &#39;NB&#39; | null } // smoll c of hundred thirty five 
-</span><span>type NullablePerson = { age: number | null, name: string | null, surname: string | null, gender: &#39;M&#39; | &#39;F&#39; | &#39;NB&#39; | null } // smoll c of thirty two instances
-</span><span>type ParsedPerson = { age: number, name: string, surname: string, gender: &#39;M&#39; | &#39;F&#39; | &#39;NB&#39; } | null // smoll c of four 
-</span></code></pre>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="plain"><span class="giallo-l"><span>// Example</span></span>
+<span class="giallo-l"><span>type NullableUndefinedPerson = { age?: number | null, name?: string | null, surname?: string | null, gender?: &#39;M&#39; | &#39;F&#39; | &#39;NB&#39; | null } // smoll c of hundred thirty five </span></span>
+<span class="giallo-l"><span>type NullablePerson = { age: number | null, name: string | null, surname: string | null, gender: &#39;M&#39; | &#39;F&#39; | &#39;NB&#39; | null } // smoll c of thirty two instances</span></span>
+<span class="giallo-l"><span>type ParsedPerson = { age: number, name: string, surname: string, gender: &#39;M&#39; | &#39;F&#39; | &#39;NB&#39; } | null // smoll c of four </span></span></code></pre>
 <p>Yep, a messy type has a smoll c of hundred and thirty-five instances, a nullable one smoll c of thirty-two and parsed one smoll c of four.
 Hurray for the parsers, <code>yarn install zod</code>.</p>
 <h2 id="the-power-of-a-function">the power of a function</h2>
 <p>To count the smoll c cardinality of a function we calculate the power of the smoll c of its output as the base and the smoll c of its input as the exponent.</p>
-<pre style="background-color:#2b303b;color:#c0c5ce;"><code><span>// Expotents
-</span><span>type OneToThePowerOfTwo: (two: Two) =&gt; One //smoll c of one! - one possible implementation.
-</span><span>type OneToThePowerOfThree: (three: Three) =&gt; One // smoll c of one! - one possible implementation.
-</span><span>type ThreeToThePowerOfOne: (one: One) =&gt; Two // smoll c of two (two constant functions)
-</span><span>type ThreeToThePowerOfOne: (one: One) =&gt; Three // smoll c of three (three constant functions)
-</span><span>type ZeroToThePowerOfThree: (three: Three) =&gt; never // smoll c of zero! - zero possible implementations.
-</span><span>type TwoToThePowerOfTwo: (two: Two) =&gt; Two // smoll c of four 
-</span><span>type TwoAndTwoToThePowerOfTwo: ({two: Two, two2: Two}) =&gt; Two // smoll c of sixteen
-</span><span>type TwoAndTwoToThePowerOfTwo: ({two: Two, two2: Two}) =&gt; Two | null // smoll c of eighty one
-</span><span>type NullableTwoAndNullableTwoToThePowerOfTwo: ({two: Two | null, two2: Two | null}) =&gt; Two // smoll c of five hundred twelve
-</span><span>type NullableTwoAndNullableTwoToThePowerOfTwo: ({two: Two | null, two2: Two | null}) =&gt; Two | null // smoll c of nineteen thousand six hundred eighty three
-</span></code></pre>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="plain"><span class="giallo-l"><span>// Expotents</span></span>
+<span class="giallo-l"><span>type OneToThePowerOfTwo: (two: Two) =&gt; One //smoll c of one! - one possible implementation.</span></span>
+<span class="giallo-l"><span>type OneToThePowerOfThree: (three: Three) =&gt; One // smoll c of one! - one possible implementation.</span></span>
+<span class="giallo-l"><span>type ThreeToThePowerOfOne: (one: One) =&gt; Two // smoll c of two (two constant functions)</span></span>
+<span class="giallo-l"><span>type ThreeToThePowerOfOne: (one: One) =&gt; Three // smoll c of three (three constant functions)</span></span>
+<span class="giallo-l"><span>type ZeroToThePowerOfThree: (three: Three) =&gt; never // smoll c of zero! - zero possible implementations.</span></span>
+<span class="giallo-l"><span>type TwoToThePowerOfTwo: (two: Two) =&gt; Two // smoll c of four </span></span>
+<span class="giallo-l"><span>type TwoAndTwoToThePowerOfTwo: ({two: Two, two2: Two}) =&gt; Two // smoll c of sixteen</span></span>
+<span class="giallo-l"><span>type TwoAndTwoToThePowerOfTwo: ({two: Two, two2: Two}) =&gt; Two | null // smoll c of eighty one</span></span>
+<span class="giallo-l"><span>type NullableTwoAndNullableTwoToThePowerOfTwo: ({two: Two | null, two2: Two | null}) =&gt; Two // smoll c of five hundred twelve</span></span>
+<span class="giallo-l"><span>type NullableTwoAndNullableTwoToThePowerOfTwo: ({two: Two | null, two2: Two | null}) =&gt; Two | null // smoll c of nineteen thousand six hundred eighty three</span></span></code></pre>
 <p>A function written either using the <code>function</code> keyword or a cute fat <code>=&gt;</code> is the exponent of our algebra and makes a mess pretty fast.
 Functional programming techniques like abstracting away optionality allow your domain functions to stay at c of sixteen even if due to noise they are operating in uncomprehensible complexity (smoll c of 1k or larger?),
 but this article is not a lecture on functional programming (or is it?).</p>
 <h2 id="closures">closures</h2>
 <p>When counting smoll c of a function, do include all the possible inputs and outputs, including immutable variables as input and mutable as output and input! It is revealing.</p>
-<pre style="background-color:#2b303b;color:#c0c5ce;"><code><span>// Closures
-</span><span>let c: boolean = true;
-</span><span>
-</span><span>const f: (a: boolean) =&gt; boolean = // implementation 
-</span></code></pre>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="plain"><span class="giallo-l"><span>// Closures</span></span>
+<span class="giallo-l"><span>let c: boolean = true;</span></span>
+<span class="giallo-l"></span>
+<span class="giallo-l"><span>const f: (a: boolean) =&gt; boolean = // implementation </span></span></code></pre>
 <p>The smoll c should be not four but <code>(a: boolean, c: boolean) =&gt; [boolean, boolean]</code> two hundred fifty-six.
 This is yet another reason not to inline your functions. Let the compilers do it.</p>
 <h2 id="smoll-c-and-code-branching">smoll c and code branching</h2>
@@ -181,15 +172,14 @@ Whenever you wonder if <code>{ streamingURL?: string, streamingTYPE?: 'A' | 'B',
 All domain complexity should always be shifted left up to the entry point of the program and then ruthlessly parsed of existence.</p>
 <h2 id="some-fun-edge-cases">some fun edge cases</h2>
 <p>The proposed approximation of domain complexity has some funky edge cases which make sense.</p>
-<pre style="background-color:#2b303b;color:#c0c5ce;"><code><span>// Some edge cases
-</span><span>type LessNumbers = (a: number, b : number) =&gt; number // smoll c of one
-</span><span>type MoreNumbers = (a: number, b: number, c: number, d: number) =&gt; number // smoll c of one
-</span><span>type ANumber = (a: number) =&gt; number // smoll c of one
-</span><span>type LessBools = (a: boolean, b: boolean) =&gt;  boolean // smoll c of sixteen
-</span><span>type LessBools = (a: boolean, b: boolean, c: boolean) =&gt;  boolean // smoll c of two hundred fifty-six
-</span><span>type ANumberAndTwoBooleans = (a: number, b: boolean, c: boolean) =&gt;  boolean // smoll c of sixteen
-</span><span>type ANumberAndTwoBooleans = (a: number | null, b: boolean, c: boolean) =&gt;  boolean // smoll c of two hundred fifty six
-</span></code></pre>
+<pre class="giallo" style="color: #24292E; background-color: #FFFFFF;"><code data-lang="plain"><span class="giallo-l"><span>// Some edge cases</span></span>
+<span class="giallo-l"><span>type LessNumbers = (a: number, b : number) =&gt; number // smoll c of one</span></span>
+<span class="giallo-l"><span>type MoreNumbers = (a: number, b: number, c: number, d: number) =&gt; number // smoll c of one</span></span>
+<span class="giallo-l"><span>type ANumber = (a: number) =&gt; number // smoll c of one</span></span>
+<span class="giallo-l"><span>type LessBools = (a: boolean, b: boolean) =&gt;  boolean // smoll c of sixteen</span></span>
+<span class="giallo-l"><span>type LessBools = (a: boolean, b: boolean, c: boolean) =&gt;  boolean // smoll c of two hundred fifty-six</span></span>
+<span class="giallo-l"><span>type ANumberAndTwoBooleans = (a: number, b: boolean, c: boolean) =&gt;  boolean // smoll c of sixteen</span></span>
+<span class="giallo-l"><span>type ANumberAndTwoBooleans = (a: number | null, b: boolean, c: boolean) =&gt;  boolean // smoll c of two hundred fifty six</span></span></code></pre>
 <p>The assumption here is that some of the code does something with numbers - we do not know what and it is not interesting to a witch. It should never change, thus - let it go - smoll c of one.
 Once you put a number and two booleans we can expect that the code will choose what to do with a number. This is a scary thought.
 Once you put a nullable number and two booleans we can expect that the code will choose what to do with a number it can choose to create out of nothing in different ways. This is a very, very scary thought indeed.</p>
@@ -208,11 +198,11 @@ Yet, the easiest way to do it in estimates is to define the constant c as one an
         
         <i class="fas fa-tags"></i>
         
-        <a class="tag" href="https://lunch.support/tags/development">&nbsp;development</a>
+        <a class="tag" href="https://mhcurylo.github.io/tags/development">&nbsp;development</a>
         
-        <a class="tag" href="https://lunch.support/tags/software">&nbsp;software</a>
+        <a class="tag" href="https://mhcurylo.github.io/tags/software">&nbsp;software</a>
         
-        <a class="tag" href="https://lunch.support/tags/design">&nbsp;design</a>
+        <a class="tag" href="https://mhcurylo.github.io/tags/design">&nbsp;design</a>
         
         
       </div>
