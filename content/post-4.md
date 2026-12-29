@@ -14,7 +14,7 @@ mathjax = "tex-mml"
 Every software witch keeps a pouch of Big O notation in the pocket of her skirt, just in case their microprocessor overheats or a db stalls.
 
 The pouch of Big O at hand can assist her in estimating the time complexity of her hand-woven text files. 
-It tells a witch how much the toil on the silicon increases with the growth of the input, a toil which translates into latency, a latency which causes attention lose and boredom in humans.
+It tells a witch how much the toil on the silicon increases with the growth of the input, a toil which translates into latency, a latency which causes attention loss and boredom in humans.
 
 A witch cares about humans as much as some humans care about their pets and thus tries not to cause harm of boredom by neglect. 
 
@@ -29,7 +29,7 @@ Domain complexity can be loosely defined as the maximum number of pattern matche
 I propose a smoll c notation as a way of estimating the number of branches you have to cover and thus the complexity of domains.
 
 It is based on a basic idea of measuring the Cardinality of basic types by ignoring the stuff with a large capital C Cardinality by assigning a smoll c cardinality of one to it.
-All is left is counting the smoll c cardinality of complex Algebraic Data Types algebraically, just as it done for the large C Cardinality.
+All that is left is counting the smoll c cardinality of complex Algebraic Data Types algebraically, just as it is done for the large C Cardinality.
 
 ## The Large C Cardinality
 
@@ -45,7 +45,7 @@ All `numbers` and `strings` have a cardinality of one to her, a bazillion of ins
 ## some types
 
 To assign smoll c to a basic type write the number of its instances or one if it is larger than sensible.
-Thus a smoll c cardinality is one for basic lanugage types except a boolean and a never. Never is never, zero not null. A boolean gets a cute little two. 
+Thus a smoll c cardinality is one for basic language types except a boolean and a never. Never is never, zero not null. A boolean gets a cute little two. 
 
     // the types
     never // c of zero
@@ -63,7 +63,7 @@ Why? Because it is a sum type of unit types! So we treat it as a sum of some one
     // the enums
     type Zero = never; // no instance, c of zero
     type One = 'OneOfOne'; // one instance, c of one
-    type Two = 'OneOfTwo' | 'TwoOfTwo'; // two instances, co of two
+    type Two = 'OneOfTwo' | 'TwoOfTwo'; // two instances, c of two
     type Three = 'OneOfThree' | 'TwoOfThree' | 'ThreeOfThree'; // three instances, c of three
     type Four = 'OneOfFour' | 'TwoOfFour' | 'ThreeOfFour' | 'FourOfFour'; // four instances, c of four
 
@@ -101,7 +101,7 @@ Let us look at a few types.
     // The products
 
     type ProductWithOne = { two: Two, one: One }// c of two
-    type ProductWithZero = { two: Two, zero: Zero }// no instances, c of zer!
+    type ProductWithZero = { two: Two, zero: Zero }// no instances, c of zero!
     type ProductOfThreeAndTwo = { three: Three, two: Two }  // c of six 
     type ProductOfFourAndThreeAndTwo= { four: Four, three: Three, two: Two }  // c of twenty-four
     type ProductOfFourAndThreeAndnumber= { four: Four, three: Three, number: number }  // c of twelve 
@@ -129,10 +129,10 @@ Hurray for the parsers, `yarn install zod`.
 
 To count the smoll c cardinality of a function we calculate the power of the smoll c of its output as the base and the smoll c of its input as the exponent.
 
-    // Expotents
+    // Exponents
     type OneToThePowerOfTwo: (two: Two) => One //smoll c of one! - one possible implementation.
     type OneToThePowerOfThree: (three: Three) => One // smoll c of one! - one possible implementation.
-    type ThreeToThePowerOfOne: (one: One) => Two // smoll c of two (two constant functions)
+    type TwoToThePowerOfOne: (one: One) => Two // smoll c of two (two constant functions)
     type ThreeToThePowerOfOne: (one: One) => Three // smoll c of three (three constant functions)
     type ZeroToThePowerOfThree: (three: Three) => never // smoll c of zero! - zero possible implementations.
     type TwoToThePowerOfTwo: (two: Two) => Two // smoll c of four 
@@ -142,7 +142,7 @@ To count the smoll c cardinality of a function we calculate the power of the smo
     type NullableTwoAndNullableTwoToThePowerOfTwo: ({two: Two | null, two2: Two | null}) => Two | null // smoll c of nineteen thousand six hundred eighty three
 
 A function written either using the `function` keyword or a cute fat `=>` is the exponent of our algebra and makes a mess pretty fast.
-Functional programming techniques like abstracting away optionality allow your domain functions to stay at c of sixteen even if due to noise they are operating in uncomprehensible complexity (smoll c of 1k or larger?),
+Functional programming techniques like abstracting away optionality allow your domain functions to stay at c of sixteen even if due to noise they are operating in incomprehensible complexity (smoll c of 1k or larger?),
 but this article is not a lecture on functional programming (or is it?). 
 
 ## closures
@@ -160,13 +160,13 @@ This is yet another reason not to inline your functions. Let the compilers do it
 
 ## smoll c and code branching
 
-On a basic level, the smoll c of your function input reflects the maximum number of branches aka pattern matches on enums / data constructors / discriminated unions your function covers. Branching in code steams from branching in data types.
+On a basic level, the smoll c of your function input reflects the maximum number of branches aka pattern matches on enums / data constructors / discriminated unions your function covers. Branching in code stems from branching in data types.
 
 ## our domains 
 
 Software witches die by their domains, their database schemas and their domain functions.
 Whenever you wonder if `{ streamingURL?: string, streamingTYPE?: 'A' | 'B', streamingTOKEN?: string}` is better than `{ streaming?: { url: string, type: 'A' | 'B', token: string}` remember that the smoll c is like twelve to three and shift the nulls left to the parent function, the parent product datatype etc.
-All domain complexity should always be shifted left up to the entry point of the program and then ruthlessly parsed of existence.
+All domain complexity should always be shifted left up to the entry point of the program and then ruthlessly parsed out of existence.
 
 ## some fun edge cases 
 
@@ -187,7 +187,7 @@ Once you put a nullable number and two booleans we can expect that the code will
 
 ## why one for the complex stuff?
 
-I could propose more sensible mathematically constant c for complex types (number would have complexity of c as complex). At the end of the computation one could just ignore the c to the power of c as 'to large to care for'.
+I could propose more sensible mathematically constant c for complex types (number would have complexity of c as complex). At the end of the computation one could just ignore the c to the power of c as 'too large to care for'.
 Yet, the easiest way to do it in estimates is to define the constant c as one and replace it with one before even starting the computation.
 
 ## thanks!

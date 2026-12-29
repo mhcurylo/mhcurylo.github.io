@@ -4,6 +4,7 @@ base_url = "https://mhcurylo.github.io"
 # Whether to automatically compile all Sass files in the sass directory
 compile_sass = true
 theme = "anatole-zola"
+generate_feeds = true
 
 title = "lunch|support"
 description = "Philosophy as self help for software peoples."
